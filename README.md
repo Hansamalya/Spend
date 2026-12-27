@@ -2,7 +2,7 @@
 
 > **Make money make sense.** SpendSense is a responsive personal-finance dashboard that turns transaction records into a clear view of income, expenses, savings, category budgets, and data-based spending insights.
 
-![SpendSense overview](docs/screenshots/01-overview.png)
+![SpendSense overview](01-overview.png)
 
 ## Table of contents
 
@@ -51,7 +51,7 @@ The Overview page is the main financial summary.
 
 The month and category filters, along with transaction search, are used to focus the dashboard on a selected subset of records.
 
-![SpendSense overview dashboard](docs/screenshots/01-overview.png)
+![SpendSense overview dashboard](01-overview.png)
 
 ### 2. Transactions
 
@@ -67,7 +67,7 @@ The Transactions page provides a table view of imported financial records.
 
 This page is intended to make it easier to inspect individual records behind the totals and charts.
 
-![SpendSense transactions page](docs/screenshots/02-transactions.webp)
+![SpendSense transactions page](02-transactions.webp)
 
 ### 3. Budgets
 
@@ -83,7 +83,7 @@ The Budgets page compares spending in each category with a user-defined monthly 
 
 The progress indicator is calculated from the category's recorded expenses and its configured budget. If spending reaches or exceeds the budget, the progress indicator changes to a warning tone.
 
-![SpendSense budgets page](docs/screenshots/03-budgets.png)
+![SpendSense budgets page](03-budgets.png)
 
 ### 4. Insights
 
@@ -97,7 +97,7 @@ The current implementation presents three data-based insights:
 
 These are rule-based calculations, not predictions from a trained machine-learning model. Each insight is derived from the transaction data currently in the application.
 
-![SpendSense insights page](docs/screenshots/04-insights.webp)
+![SpendSense insights page](04-insights.webp)
 
 ## How SpendSense works
 
